@@ -1,0 +1,95 @@
+_target_: nuplan.planning.scenario_builder.scenario_filter.ScenarioFilter
+_convert_: "all"
+
+# Scenarios with ego at fault collisions (score=0.0)
+# Source: model_2025-11-04-20-02-04 simulation results
+# Total scenarios: 70
+
+scenario_types: null
+
+scenario_tokens:
+  - "e72fb7eca4b857a6"  # ttc_score: 0.0, collision_score: 0.0
+  - "15455c755f3d5f8e"  # ttc_score: 0.0, collision_score: 0.0
+  - "8ac5e0919877529a"  # ttc_score: 0.0, collision_score: 0.0
+  - "5e0cf44e7e735acb"  # ttc_score: 0.0, collision_score: 0.0
+  - "6744a91db9485d20"  # ttc_score: 0.0, collision_score: 0.0
+  - "0b23f003881e5a2f"  # ttc_score: 0.0, collision_score: 0.0
+  - "2f88c85f16a6567f"  # ttc_score: 0.0, collision_score: 0.0
+  - "022fcc82f6d55f46"  # ttc_score: 0.0, collision_score: 0.0
+  - "3b6c8de3cfa45f67"  # ttc_score: 0.0, collision_score: 0.0
+  - "6badb2820fd251fd"  # ttc_score: 0.0, collision_score: 0.0
+  - "82d44a9b699e5a87"  # ttc_score: 0.0, collision_score: 0.0
+  - "83a18a11bf9b5baa"  # ttc_score: 0.0, collision_score: 0.0
+  - "0ba3bc329f625a87"  # ttc_score: 0.0, collision_score: 0.0
+  - "5e22eb66e795588d"  # ttc_score: 0.0, collision_score: 0.0
+  - "a7d5055f7958550f"  # ttc_score: 0.0, collision_score: 0.0
+  - "d651f6468ef752e1"  # ttc_score: 0.0, collision_score: 0.0
+  - "c5b92860ee7a565e"  # ttc_score: 0.0, collision_score: 0.0
+  - "30e0f8ea46375f52"  # ttc_score: 0.0, collision_score: 0.0
+  - "558d1c44968c5319"  # ttc_score: 0.0, collision_score: 0.0
+  - "dc09c00279cd54a7"  # ttc_score: 0.0, collision_score: 0.0
+  - "e70f19d46048540a"  # ttc_score: 0.0, collision_score: 0.0
+  - "1bb4a47dd9f155cd"  # ttc_score: 0.0, collision_score: 0.0
+  - "834d5f5b024d5b4f"  # ttc_score: 0.0, collision_score: 0.0
+  - "b44ae5b2fd4c572f"  # ttc_score: 0.0, collision_score: 0.0
+  - "0adcd0e658d359a7"  # ttc_score: 0.0, collision_score: 0.0
+  - "d9af410284a9558a"  # ttc_score: 0.0, collision_score: 0.0
+  - "dc71315766a458aa"  # ttc_score: 0.0, collision_score: 0.0
+  - "15320d9700e152e2"  # ttc_score: 0.0, collision_score: 0.0
+  - "150f990d11255003"  # ttc_score: 0.0, collision_score: 0.0
+  - "1729f89fec425d59"  # ttc_score: 0.0, collision_score: 0.0
+  - "5598103d55ca5cc2"  # ttc_score: 0.0, collision_score: 0.0
+  - "6545d57f36cb59cf"  # ttc_score: 0.0, collision_score: 0.0
+  - "caaab29c36ef5bee"  # ttc_score: 0.0, collision_score: 0.0
+  - "e2c9d4f7a6ca5df7"  # ttc_score: 0.0, collision_score: 0.0
+  - "bc9cc5644a0454b0"  # ttc_score: 0.0, collision_score: 0.0
+  - "067488f23ef3554a"  # ttc_score: 0.0, collision_score: 0.0
+  - "756942237cdf5a95"  # ttc_score: 0.0, collision_score: 0.0
+  - "d76bf6cad6775ab9"  # ttc_score: 0.0, collision_score: 0.0
+  - "d145b19c2d0b541a"  # ttc_score: 0.0, collision_score: 0.0
+  - "35c34962ceb55ae1"  # ttc_score: 0.0, collision_score: 0.0
+  - "a5617ebfe1ec5b2e"  # ttc_score: 0.0, collision_score: 0.0
+  # - "1f82b16afa96569a"  # ttc_score: 0.0, collision_score: 0.0  # considered impossible scenario.
+  - "c7468120b03a56e7"  # ttc_score: 0.0, collision_score: 0.0
+  - "90c1f6c5e89352be"  # ttc_score: 0.0, collision_score: 0.0
+  - "42dc17b3a3e551bc"  # ttc_score: 0.0, collision_score: 0.0
+  - "8ebcb8a509965dc0"  # ttc_score: 0.0, collision_score: 0.0
+  - "cde6323828d75043"  # ttc_score: 0.0, collision_score: 0.0
+  - "2aff210d87d25cf5"  # ttc_score: 0.0, collision_score: 0.0
+  - "60c1bc7de8ee5b8a"  # ttc_score: 0.0, collision_score: 0.0
+  # - "00c202ab992e50aa"  # ttc_score: 0.0, collision_score: 0.0  # considered impossible scenario.
+  - "0942e763807c536b"  # ttc_score: 0.0, collision_score: 0.0
+  - "59bb3fec07495d87"  # ttc_score: 0.0, collision_score: 0.0
+  - "9f97c852a33c5df5"  # ttc_score: 0.0, collision_score: 0.0
+  - "84fc152d339359b8"  # ttc_score: 0.0, collision_score: 0.0
+  - "e52a507151b45124"  # ttc_score: 0.0, collision_score: 0.0
+  - "b771a8b79cc45834"  # ttc_score: 0.0, collision_score: 0.0
+  - "1c7d81d771715ba6"  # ttc_score: 0.0, collision_score: 0.0
+  - "7b7128c02637583e"  # ttc_score: 0.0, collision_score: 0.0
+  - "457238fe173052e9"  # ttc_score: 0.0, collision_score: 0.0
+  - "d9fd1bec7465502d"  # ttc_score: 0.0, collision_score: 0.0
+  - "ffbd3b860a825ef9"  # ttc_score: 0.0, collision_score: 0.0
+  - "04c0e32756d351e2"  # ttc_score: 0.0, collision_score: 0.0
+  - "6be690074b835ee7"  # ttc_score: 0.0, collision_score: 0.0
+  - "f46984fbdd745dca"  # ttc_score: 0.0, collision_score: 0.0
+  - "0ebba0e8fbd3528f"  # ttc_score: 0.0, collision_score: 0.0
+  - "e8a0328d71c95c9e"  # ttc_score: 0.0, collision_score: 0.0
+  - "6d34396ecc375932"  # ttc_score: 0.0, collision_score: 0.0
+  - "011a76cbdda851bb"  # ttc_score: 0.0, collision_score: 0.0
+  - "c2f0546ea2565af3"  # ttc_score: 0.0, collision_score: 0.0
+  - "9795ff6460a358c5"  # ttc_score: 0.0, collision_score: 0.0
+
+log_names: ${splitter.log_splits.val}
+map_names: null
+
+num_scenarios_per_type: null
+limit_total_scenarios: null
+timestamp_threshold_s: 15
+ego_displacement_minimum_m: null # Whether to remove scenarios where the ego moves less than a certain amount
+ego_start_speed_threshold: null # Limit to scenarios where the ego reaches a certain speed from below
+ego_stop_speed_threshold: null # Limit to scenarios where the ego reaches a certain speed from above
+speed_noise_tolerance: null # Value at or below which a speed change between two timepoints should be ignored as noise.
+
+expand_scenarios: false
+remove_invalid_goals: true
+shuffle: false

@@ -1,0 +1,24 @@
+logs/*
+*/.vscode/*
+*/.git/*
+exp/*
+.vscode
+__pycache__/
+*.egg-info/
+*.png
+*.pt
+*.mp4
+*.npz
+
+# ignored folders
+ckpt/
+image*
+exp/
+cache/
+checkpoints/model.pth
+debug/
+
+# ignored files
+requirements_torch.txt
+run_nuboard.ipynb
+debug/test_distance_gradients.py
